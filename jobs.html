@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs - HireReady</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo">HireReady</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="company.html">Companies</a>
+                <a href="auth.html" class="btn btn-outline">Login</a>
+            </div>
+        </nav>
+    </div>
+
+    <main class="container" style="margin-top: 40px;">
+        
+        <div class="card" style="margin-bottom: 30px; padding: 25px;">
+            <h3 style="margin-bottom: 20px; font-size: 1.2rem;">Filter Jobs</h3>
+            
+            <div style="display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start;">
+                <div>
+                    <h4 style="margin-bottom: 12px; font-size: 0.95rem; color: var(--text-dark);">Location</h4>
+                    <div style="display: flex; gap: 15px; color: var(--text-muted); font-size: 0.9rem;">
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="checkbox"> Remote</label>
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="checkbox"> Bangalore</label>
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="checkbox"> Delhi</label>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="margin-bottom: 12px; font-size: 0.95rem; color: var(--text-dark);">Job Type</h4>
+                    <div style="display: flex; gap: 15px; color: var(--text-muted); font-size: 0.9rem;">
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="checkbox"> Full Time</label>
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="checkbox"> Internship</label>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="margin-bottom: 12px; font-size: 0.95rem; color: var(--text-dark);">Experience</h4>
+                    <div style="display: flex; gap: 15px; color: var(--text-muted); font-size: 0.9rem;">
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="radio" name="exp"> 0–1 Yrs</label>
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="radio" name="exp"> 2–4 Yrs</label>
+                        <label style="display: flex; align-items: center; gap: 5px;"><input type="radio" name="exp"> 5+ Yrs</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section>
+            <div class="card" style="margin-bottom: 20px;">
+                <h2 style="font-size: 1.2rem; margin-bottom: 5px;">Frontend Developer</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Google · Bangalore</p>
+                <p style="margin: 8px 0; font-weight: 500;">₹10–15 LPA</p>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px;">HTML CSS JavaScript</p>
+                <a href="job-detail.html" class="btn btn-primary">View Details</a>
+            </div>
+
+            <div class="card" style="margin-bottom: 20px;">
+                <h2 style="font-size: 1.2rem; margin-bottom: 5px;">Backend Developer</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Amazon · Remote</p>
+                <p style="margin: 8px 0; font-weight: 500;">₹12–18 LPA</p>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px;">Java Spring MySQL</p>
+                <a href="job-detail.html" class="btn btn-primary">View Details</a>
+            </div>
+
+            <div class="card" style="margin-bottom: 20px;">
+                <h2 style="font-size: 1.2rem; margin-bottom: 5px;">Data Analyst</h2>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Flipkart · Bangalore</p>
+                <p style="margin: 8px 0; font-weight: 500;">₹8–12 LPA</p>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px;">SQL Excel Python</p>
+                <a href="job-detail.html" class="btn btn-primary">View Details</a>
+            </div>
+
+            <div style="display: flex; align-items: center; ; gap: 15px; margin-top: 30px; margin-bottom: 40px;">
+                <button class="btn btn-outline" style="padding: 6px 15px;">Prev</button>
+                <span style="font-size: 0.9rem; color: var(--text-dark);">Page 1 of 5</span>
+                <button class="btn btn-outline" style="padding: 6px 15px;">Next</button>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background-color: #0f172a; width: 100%; padding: 40px 0; margin-top: 60px;">
+        <div class="container" style="display: flex; justify-content: space-around; align-items: center; color: white;">
+            <p style="margin: 0;">© 2026 HireReady. All rights reserved.</p>
+            <div style="display: flex; gap: 30px;">
+                <a href="#" style="color: white; text-decoration: none; font-size: 0.9rem;">Privacy</a>
+                <a href="#" style="color: white; text-decoration: none; font-size: 0.9rem;">Terms</a>
+                <a href="#" style="color: white; text-decoration: none; font-size: 0.9rem;">Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
